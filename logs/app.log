@@ -1,0 +1,13 @@
+INFO User logged in
+WARNING Memory usage high
+ERROR Database timeout
+ERROR Database timeout
+ERROR Connection refused
+CRITICAL Service crashed
+INFO Backup completed
+WARNING CPU spike detected
+ERROR Permission denied
+CRITICAL Out of memory
+ERROR Database timeout
+ERROR Connection refused
+
